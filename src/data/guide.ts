@@ -1,4 +1,8 @@
 export const checked='2026-10-29';
+export const bottomStation = {
+  label: "Operator’s Bottom Station page",
+  url: "https://www.chandragirihills.com/bottom-station/"
+};
 export const sources={ride:'https://www.chandragirihills.com/cable-car-ride/',faq:'https://www.chandragirihills.com/faq/',contact:'https://www.chandragirihills.com/contact/',route:'https://www.chandragirihills.com/map/',tickets:'https://www.chandragirihills.com/cable-car-ride/',maps:'https://maps.app.goo.gl/Rgg86Zios8XGvSxV7',temple:'https://www.chandragirihills.com/bhaleshwor-mahadev-temple/'};
 export const sections=[
  {id:'plan',title:'माथिल्लो स्टेसन र चढ्ने स्थान फरक हुन्',text:[

@@ -14,6 +14,7 @@ export interface TopicSection {
 }
 export interface TopicFaq { q: string; a: string }
 export interface TopicImage { src: string; alt: string; caption: string }
+export interface TopicLink { label: string; url: string }
 export interface Topic {
   slug: string;
   group: GroupId;
@@ -28,6 +29,13 @@ export interface Topic {
   faqs: TopicFaq[];
   related: string[];
   image?: TopicImage;
+  directions?: TopicLink;
+  localDetails?: {
+    checked: string;
+    nepaliTitle: string;
+    nepaliSummary: string;
+    sources: TopicLink[];
+  };
 }
 
 export const CHECKED = "2026-10-29";

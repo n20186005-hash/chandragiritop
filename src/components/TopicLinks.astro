@@ -19,7 +19,7 @@ const note = lang === 'en'
           <h3>{lang === 'en' ? g.label : g.labelNe}</h3>
           {lang === 'en' && <p class="small">{g.blurb}</p>}
           <ul class="guide-links">
-            {g.items.map((t) => <li><a href={topicPath(t.slug)} lang="en">{t.h1}</a></li>)}
+            {g.items.map((t) => <li><a href={topicPath(t.slug)} lang={lang === 'ne' && t.localDetails ? 'ne' : 'en'}>{lang === 'ne' && t.localDetails ? t.localDetails.nepaliTitle : t.h1}</a></li>)}
           </ul>
         </div>
       ))}

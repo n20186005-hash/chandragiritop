@@ -24,7 +24,7 @@ const lds = [
     description: topic.description,
     inLanguage: 'en',
     isPartOf: { '@id': SITE_URL + '/#website' },
-    about: { '@id': SITE_URL + '/#attraction' }
+    about: topic.localDetails ? { '@type': 'Place', name: topic.h1 } : { '@id': SITE_URL + '/#attraction' }
   },
   {
     '@context': 'https://schema.org',
@@ -55,8 +55,12 @@ const lds = [
       <p class="kicker">Chandragiri · {groupName} · Nepal</p>
       <h1>{topic.h1}</h1>
       <p class="lead">{topic.lead}</p>
-      <p><a class="button" href="#faq">Questions answered</a> <a class="button secondary" href="/#guides">All guides</a></p>
-      <p class="badge">Guide checked {CHECKED} · operator information, not a live feed</p>
+      <p>
+        {topic.directions && <><a class="button" href={topic.directions.url}>{topic.directions.label}</a>{' '}</>}
+        <a class={topic.directions ? 'button secondary' : 'button'} href="#faq">Questions answered</a>{' '}
+        <a class="button secondary" href="/#guides">All guides</a>
+      </p>
+      <p class="badge">{topic.localDetails ? `Sources checked ${topic.localDetails.checked}` : `Guide checked ${CHECKED} · operator information, not a live feed`}</p>
       {topic.image && (
         <figure>
           <img src={topic.image.src} width="1280" height="960" alt={topic.image.alt} loading="lazy" />
@@ -75,6 +79,14 @@ const lds = [
       <h2>What this page answers</h2>
       <p>{topic.intro}</p>
     </section>
+
+    {topic.localDetails && (
+      <section class="section" lang="ne">
+        <h2>{topic.localDetails.nepaliTitle}</h2>
+        <p>{topic.localDetails.nepaliSummary}</p>
+        {topic.directions && <p><a href={topic.directions.url}>नक्सामा स्थान खोज्नुहोस्</a></p>}
+      </section>
+    )}
 
     <section id="quick-facts" class="section">
       <h2>Quick facts</h2>
@@ -99,13 +111,18 @@ const lds = [
       ))}
     </section>
 
-    <section id="sources" class="section">
+    {topic.localDetails ? (
+      <section id="sources" class="section">
+        <h2>Sources</h2>
+        <ul>{topic.localDetails.sources.map((s) => <li><a href={s.url}>{s.label}</a></li>)}</ul>
+      </section>
+    ) : <section id="sources" class="section">
       <h2>Sources and verification limits</h2>
       <p>Operator information was checked on {CHECKED}. Fares, opening times, breaks, last-ride cut-offs, activity prices and facility opening status can change; confirm them with the operator before travelling. The Google Maps rating snapshot shown on the homepage is a manual third-party snapshot, not a review collected by this guide, and it is not included in this page's structured data.</p>
       <p>Cable car contact published by the operator: <a href="tel:+9779802069900">{OPERATOR_PHONE}</a>.</p>
       <ul>{OPERATOR_LINKS.map((s) => <li><a href={s.url}>{s.label}</a></li>)}</ul>
       <p><a href={MAPS_URL}>Google Maps location reference</a> · <a href="/">Independent Nepali-language homepage</a></p>
-    </section>
+    </section>}
 
     <section id="related" class="section">
       <h2>Related reading</h2>

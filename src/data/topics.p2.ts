@@ -392,22 +392,22 @@ export const P2_TOPICS: Topic[] = [
     group: "nearby",
     priority: "P2",
     title: "Nearby Attractions Around Chandragiri: How to Choose",
-    description: "How to evaluate places near Chandragiri Hill and the Thankot side without relying on unverified distances, business names or opening hours.",
+    description: "Compare Thankot and Matatirtha with two road trips from the cable car base: Kirtipur’s Bagh Bhairab Temple and Taudaha Lake.",
     h1: "Choosing nearby attractions",
     lead: "Combine nearby stops around a confirmed cable car window, and verify each place before adding it to the day.",
-    intro: "Nearby-attraction lists are where thin travel pages tend to invent distances and opening times. This page gives a decision framework instead of a fabricated directory.",
+    intro: "Start with the time of your return to the Bottom Station. Thankot and Matatirtha are approach-side options, while Kirtipur and Taudaha require a separate road journey.",
     highlights: [
       "The Thankot and Matatirtha areas sit on the approach side",
-      "Distances, opening hours and current access are not verified here",
+      "Bagh Bhairab Temple and Taudaha Lake are separate road stops",
       "Place nearby stops before or after the cable car window",
       "Keep the last descent as the day's fixed point"
     ],
     sections: [
       {
-        heading: "What is genuinely nearby in this guide",
+        heading: "Choose between the approach area and a road detour",
         paragraphs: [
           "The Google Maps reference for the upper station is described with an address off Kulekhani-Phakhel-Matatirtha Road in Chandragiri, Bagmati Province. Thankot is the commonly referenced approach area for the lower station. Those are the place names this guide can support.",
-          "Beyond that, it does not publish a ranked list of attractions, exact distances or entrance details. A road name is not evidence that a specific site is open, reachable or worth adding."
+          "For Newa temple architecture, consider Bagh Bhairab in Kirtipur’s old town. For birdwatching, choose Taudaha Lake south of Kirtipur. Start either road leg after descending to the Bottom Station, then check your onward route before committing."
         ]
       },
       {
@@ -430,11 +430,11 @@ export const P2_TOPICS: Topic[] = [
       }
     ],
     faqs: [
-      { q: "What is close to Chandragiri cable car?", a: "Thankot and the Matatirtha area are the approach-side place names this guide can support. It does not publish verified distances, business listings or opening hours for other sites." },
+      { q: "What is close to Chandragiri cable car?", a: "Thankot and Matatirtha are on the approach side. Bagh Bhairab Temple and Taudaha Lake are separate destinations to consider once you have returned to the Bottom Station." },
       { q: "Can I visit other attractions on the same day?", a: "Yes in principle, as long as they sit outside the confirmed cable car window and their current access has been checked." },
       { q: "Do you list exact distances from the Top Station?", a: "No. Distances and travel times here are not independently verified, and the upper station Maps pin is not a road arrival point." }
     ],
-    related: ["thankot-travel-guide", "matatirtha-guide", "chandragiri-hiking", "day-trip-from-kathmandu"]
+    related: ["thankot-travel-guide", "matatirtha-guide", "bagh-bhairab-temple", "taudaha-lake", "chandragiri-hiking", "day-trip-from-kathmandu"]
   },
   {
     slug: "thankot-travel-guide",
@@ -674,5 +674,96 @@ export const P2_TOPICS: Topic[] = [
       { q: "Should I eat before or after the ride down?", a: "If the last descent is close, eat after descending. Otherwise confirm the return cut-off and allow time for service, not just the meal." }
     ],
     related: ["hilltop-restaurants", "thankot-travel-guide", "half-day-trip", "day-trip-from-kathmandu"]
+  },
+  {
+    slug: "bagh-bhairab-temple",
+    group: "nearby",
+    priority: "P2",
+    title: "Bagh Bhairab Temple, Kirtipur | Visiting from Chandragiri",
+    description: "Plan a separate road stop at Kirtipur’s Bagh Bhairab Temple after Chandragiri, with the old-town location, temple steps and courtyard etiquette.",
+    h1: "Bagh Bhairab Temple, Kirtipur",
+    lead: "Visit the three-tiered Newa temple in Kirtipur’s old town after taking the cable car back down to Thankot.",
+    intro: "Kirtipur Municipality identifies the temple as the Baghbhairav complex in Ward 1 and describes Bhairav in tiger form as a protector deity. This is a separate stop from Bhaleshwor Mahadev on the Chandragiri summit.",
+    directions: { label: "Find the temple on Google Maps", url: "https://www.google.com/maps/search/?api=1&query=Bagh+Bhairab+Temple%2C+Kirtipur" },
+    localDetails: {
+      checked: "2026-11-26",
+      nepaliTitle: "कीर्तिपुरको बाघ भैरव मन्दिर",
+      nepaliSummary: "थानकोटको तल्लो स्टेसनमा ओर्लेपछि चालकलाई कीर्तिपुर वडा नं. १ को बाघ भैरव मन्दिर लैजान भन्नुहोस्। तीनतले नेवाः शैलीको मन्दिर उचालिएको जगमा छ र माथि पुग्न ढुङ्गाका सिँढी छन्। पूजा भइरहेमा बाटो खुला राख्नुहोस्। भित्र पस्न वा फोटो खिच्न मिल्छ कि भनेर त्यहाँ सोध्नुहोस्।",
+      sources: [
+        { label: "Kirtipur Municipality — Baghbhairav temple heritage record", url: "https://kirtipurmun.gov.np/heritage/baghbhairav/index.html?lang=ne" },
+        { label: "Nepal Tourism Board — Kirtipur", url: "https://ntb.gov.np/en/kirtipur" }
+      ]
+    },
+    highlights: [
+      "Location: Baghbhairav complex, Kirtipur Ward 1",
+      "Look for the three roof tiers and carved timber from the approach",
+      "Stone steps lead up to the temple’s raised platform"
+    ],
+    sections: [
+      {
+        heading: "From the cable car to the old town",
+        paragraphs: [
+          "First descend to the Bottom Station at Godam, Thankot. Set a fresh navigation destination for Bagh Bhairab Temple, Kirtipur. Ask your driver where they can drop you and collect you in the old town, particularly if you want to limit uphill walking.",
+          "Leave the stop optional if the cable car queue or road traffic eats into your afternoon. Ask locally about temple access before making a special trip for worship."
+        ]
+      },
+      {
+        heading: "What you can see on the approach",
+        paragraphs: [
+          "Look up from the approach for the stacked roofs and decorated timber supports. The municipal heritage record describes two stone elephants near the entry steps. Daily worship takes place here. Keep the route clear for worshippers and ask before photographing a ceremony or entering an inner worship area."
+        ]
+      }
+    ],
+    faqs: [
+      { q: "What name should I give my driver?", a: "Ask for Bagh Bhairab Temple in old Kirtipur, Ward 1. The municipality also writes the name as Baghbhairav." },
+      { q: "Are there steps at the temple?", a: "The municipal heritage record describes a stone stairway up to the raised platform. If steps are difficult, ask about the drop-off and plan to view the exterior from where you can comfortably reach." },
+      { q: "Can I go inside at any time?", a: "Ask locally before travelling for a particular opening time or ritual. Follow posted directions and any instructions from people managing access." }
+    ],
+    related: ["nearby-attractions", "base-station", "taudaha-lake"]
+  },
+  {
+    slug: "taudaha-lake",
+    group: "nearby",
+    priority: "P2",
+    title: "Taudaha Lake, Kirtipur | Visiting from Chandragiri",
+    description: "Make Taudaha Lake a separate road stop after Chandragiri. Find the lake south of Kirtipur and plan a short birdwatching visit by the shore.",
+    h1: "Taudaha Lake, Kirtipur",
+    lead: "For a quieter second stop, head to Taudaha south of Kirtipur after you return to the cable car’s Bottom Station.",
+    intro: "The Nepal Tourism Board lists Taudaha as a birdwatching stop. Kirtipur Municipality designates a protected buffer around the lake for its natural and cultural value.",
+    directions: { label: "Find Taudaha on Google Maps", url: "https://www.google.com/maps/search/?api=1&query=Taudaha+Lake%2C+Kirtipur" },
+    localDetails: {
+      checked: "2026-11-26",
+      nepaliTitle: "कीर्तिपुरको टौदह",
+      nepaliSummary: "केबल कारबाट थानकोटको तल्लो स्टेसनमा फर्किएपछि कीर्तिपुरको दक्षिणतर्फको टौदह छुट्टै सडक गन्तव्यका रूपमा राख्नुहोस्। खुला किनाराबाट शान्त भएर चरा हेर्नुहोस्। जानुअघि प्रवेश र फर्किने गाडीको व्यवस्था बुझ्नुहोस्।",
+      sources: [
+        { label: "Nepal Tourism Board — Taudaha in its Kirtipur guide", url: "https://ntb.gov.np/en/kirtipur" },
+        { label: "Kirtipur Municipality — Taudaha Lake conservation zone (section 46, PDF)", url: "https://kirtipurmun.gov.np/storage/01KBERB9E3S6ZDSNQFHGKETMA6.pdf?lang=ne" }
+      ]
+    },
+    highlights: [
+      "Location: south of Kirtipur",
+      "Plan for quiet birdwatching from the open shore",
+      "Check current access and arrange your onward ride before leaving Thankot"
+    ],
+    sections: [
+      {
+        heading: "Put the lake after the cable car",
+        paragraphs: [
+          "Meet your driver at the Bottom Station and enter Taudaha Lake as a new destination. Agree a pickup point near the entrance before the driver leaves. If you are also considering Kirtipur’s old town, choose one stop if daylight or the return drive is tight."
+        ]
+      },
+      {
+        heading: "Watch from the shore",
+        paragraphs: [
+          "If the lake is open, start from a permitted shore viewpoint and pause to look across the water. Binoculars help you keep your distance. If a section of shore is closed, use the open part and follow posted directions. Carry litter out and give wildlife space."
+        ]
+      }
+    ],
+    faqs: [
+      { q: "Where is Taudaha relative to Kirtipur?", a: "The Nepal Tourism Board places it south of Kirtipur. Use Taudaha Lake as the destination for the road leg from Thankot." },
+      { q: "Do I need to walk all the way around the lake?", a: "A short visit can focus on one open viewpoint by the shore. Ask about entry and path conditions before assuming you can complete a circuit." },
+      { q: "What should I check before booking a ride?", a: "Confirm day-of access, any current entrance charge, and where your driver will pick you up for the onward journey." }
+    ],
+    related: ["nearby-attractions", "base-station", "bagh-bhairab-temple"]
   }
 ];

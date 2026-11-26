@@ -1,4 +1,5 @@
 import type { Topic } from "./topics";
+import { bottomStation } from "./guide";
 
 export const P0_TOPICS: Topic[] = [
   {
@@ -254,6 +255,7 @@ export const P0_TOPICS: Topic[] = [
     title: "Chandragiri Cable Car Base Station: Boarding at Thankot Side",
     description: "Where the Chandragiri cable car Bottom Station is, what the arrival and boarding sequence looks like, and how to set your navigation destination correctly.",
     h1: "Chandragiri cable car Base Station",
+    directions: bottomStation,
     lead: "The Bottom Station on the Thankot side is the road-access boarding point. The Top Station is where the cable car takes you.",
     intro: "Searches for a base station usually come from one practical problem: where should a taxi, bus or private car actually go? This page covers the lower station's role, the arrival sequence and the return arrangement.",
     highlights: [
@@ -267,7 +269,7 @@ export const P0_TOPICS: Topic[] = [
         heading: "Why the two stations must stay separate in your plan",
         paragraphs: [
           "The operator describes the cable car as a link between a lower station and a hilltop complex. The hilltop Maps reference is a third-party point for the upper station; it is not a verified ticket counter, car park or pickup point.",
-          "When entering a destination into a map app, use the operator's Route to the Hills guidance for the Thankot-side station. If a driver proposes the hilltop pin as the destination, clarify that you need the boarding station."
+          "Tell your driver ‘Chandragiri Cable Car Bottom Station, Godam, Thankot’ and open the operator’s Bottom Station page if they ask which end of the line you mean. Use the operator’s Route to the Hills page alongside it when planning the drive."
         ]
       },
       {

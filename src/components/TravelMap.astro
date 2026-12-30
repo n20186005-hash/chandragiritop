@@ -13,6 +13,20 @@ const mapLabel = lang === 'ne' ? 'चन्द्रागिरि यात्
 const scrollHint = lang === 'ne'
   ? 'पूरै नक्सा हेर्न बायाँ–दायाँ सार्नुहोस् वा किबोर्डका तीर कुञ्जी थिच्नुहोस्।'
   : 'Swipe sideways or use the left and right arrow keys to see the full map.';
+const klookUrl = 'https://affiliate.klook.com/redirect?aid=151323&aff_adid=1723769&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F105038-chandragiri-cable-car-ride-tour-from-kathmandu%2F';
+const tour = lang === 'en' ? {
+  title: 'Optional guided tour from Kathmandu',
+  details: 'The 4–6 hour English-language group tour offers pickup, a stop at the Chandragiri cable car base and about an hour at Swayambhunath (Monkey Temple). Cable car and temple admission cost extra on the group option. Private options may include different items. Check the pickup point, prices and inclusions before booking.',
+  label: 'Check tour prices on Klook',
+  disclosure: 'We may earn a commission if you book through this link.',
+  selfGuided: 'For a self-guided visit, follow the route above and buy cable car tickets directly from the operator.'
+} : {
+  title: 'काठमाडौंबाट वैकल्पिक गाइडसहितको भ्रमण',
+  details: 'अङ्ग्रेजी भाषाको ४–६ घण्टे समूह भ्रमणमा लिन आउने सवारी, चन्द्रागिरि केबल कारको तल्लो स्टेसन र स्वयम्भूनाथमा करिब एक घण्टाको भ्रमण समावेश छन्। समूह विकल्पमा केबल कार र स्वयम्भूनाथ प्रवेशको टिकट छुट्टै तिर्नुपर्छ। निजी भ्रमणमा समावेश सेवा फरक हुन सक्छन्। बुकिङअघि सवारी चढ्ने ठाउँ, मूल्य र समावेश सेवा हेर्नुहोस्।',
+  label: 'Klook मा भ्रमणको मूल्य हेर्नुहोस्',
+  disclosure: 'यो लिङ्कबाट बुकिङ गर्नुभयो भने हामीले कमिसन पाउन सक्छौँ।',
+  selfGuided: 'आफैँ घुम्न माथिको मार्ग पछ्याउनुहोस् र सञ्चालकबाट सिधै केबल कारको टिकट किन्नुहोस्।'
+};
 const routeLetters = 'ABCDE';
 ---
 <Base lang={lang} title={copy.title} description={copy.description}>
@@ -64,6 +78,15 @@ const routeLetters = 'ABCDE';
           ))}
         </ol>
         <p>{route.advice[lang]}</p>
+        {route.id === 'family' && (
+          <aside class="card">
+            <h3>{tour.title}</h3>
+            <p>{tour.details}</p>
+            <p>{tour.selfGuided}</p>
+            <p id="klook-disclosure">{tour.disclosure}</p>
+            <a class="tour-cta" href={klookUrl} rel="sponsored" aria-describedby="klook-disclosure">{tour.label}</a>
+          </aside>
+        )}
       </section>
     ))}
 
@@ -113,6 +136,21 @@ const routeLetters = 'ABCDE';
     line-height: 1.45;
     min-width: 1.8em;
     padding: 0 .25em;
+    text-align: center;
+  }
+  .tour-cta {
+    display: inline-flex;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    width: min(100%, 20rem);
+    min-height: 64px;
+    padding: .65rem 1rem;
+    border-radius: .6rem;
+    background: #193c31;
+    color: #fff;
+    font-size: 1.125rem;
+    font-weight: 750;
     text-align: center;
   }
   .route-stops { padding-inline-start: 1.5rem; }

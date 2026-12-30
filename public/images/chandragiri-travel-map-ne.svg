@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ne" width="640" height="674" viewBox="0 0 640 674">
+  <title>चन्द्रागिरि र काठमाडौं उपत्यकाको दक्षिणपश्चिम</title>
+  <desc>A देखि E सम्म पाँच सांकेतिक मार्ग र माथिल्लो परिसरको छुट्टै चित्र। ठूलो नक्सामा उत्तर माथि छ।</desc>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#f7f4e7"/>
+      <stop offset="1" stop-color="#f1ead8"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#385743" stroke-opacity=".10"/>
+    </pattern>
+    <path id="pine" d="m0-12-8 13h4l-6 8H10L4 1h4Zm-1 21h2v4h-2Z"/>
+    <style>
+      .place{font:700 17px system-ui,sans-serif;fill:#203b32;paint-order:stroke;stroke:#f7f4e7;stroke-width:4;stroke-linejoin:round}
+      .road{fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+      .tag text{font:800 14px system-ui,sans-serif;fill:#fff;text-anchor:middle;dominant-baseline:central}
+      .tag rect{stroke:#fff9e8;stroke-width:2}
+      .a{color:#9a2939}.b{color:#246348}.c{color:#215c9b}.d{color:#984e0a}.e{color:#703b84}
+      .tag rect{fill:currentColor}.road{stroke:currentColor}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="638" height="672" rx="22" fill="url(#paper)" stroke="#b8bb9e" stroke-width="2"/>
+  <rect x="14" y="14" width="612" height="646" rx="16" fill="url(#grid)"/>
+  <path d="M22 283Q108 221 153 244T267 294Q321 320 412 277T618 287V371Q545 330 461 368T290 377Q209 369 151 335T22 349Z" fill="#dce6c8"/>
+  <g fill="none" stroke="#a4b79b" stroke-width="1.4" opacity=".75">
+    <path d="M17 273Q105 207 158 235T277 282Q325 302 411 262T622 271"/>
+    <path d="M18 288Q115 224 170 254T282 300Q333 320 422 280T622 289"/>
+    <path d="M17 301Q112 248 166 271T280 319Q334 341 430 304T622 306"/>
+    <path d="M18 313Q112 266 166 293T277 337Q333 363 433 327T622 326"/>
+    <path d="M18 328Q110 285 162 309T271 354Q339 382 437 349T622 347"/>
+    <path d="M18 346Q108 301 156 326T267 372Q339 402 439 369T622 367"/>
+  </g>
+  <path d="M151 438q22 6 38 26t30 18l-8 10q-18-5-28-19t-37-19q-15 2-24-6l8-9Z" fill="#a3d0dc" stroke="#568a9c" stroke-width="2"/>
+  <ellipse cx="537" cy="267" rx="15" ry="9" fill="#a3d0dc" stroke="#568a9c" stroke-width="2"/>
+  <g fill="#759571" opacity=".8">
+    <use href="#pine" x="86" y="278"/><use href="#pine" x="110" y="261"/><use href="#pine" x="131" y="278"/>
+    <use href="#pine" x="300" y="277"/><use href="#pine" x="321" y="260"/><use href="#pine" x="332" y="282"/>
+    <use href="#pine" x="377" y="324"/><use href="#pine" x="400" y="312"/>
+    <use href="#pine" x="202" y="433"/><use href="#pine" x="224" y="417"/>
+  </g>
+  <path d="M548 74 537 104 548 98 559 104Z" fill="#315e4e"/>
+  <text class="place" x="548" y="62" text-anchor="middle">उ</text>
+  <path d="M484 101h16m-8-8v16" stroke="#6c806f" stroke-width="2"/>
+  <text class="place" x="464" y="127" text-anchor="middle">काठमाडौं</text>
+
+  <path class="road a" stroke-dasharray="10 8" d="M271 172Q273 230 254 291M254 291Q246 223 271 172Q340 131 380 161T489 193"/>
+  <path class="road b" stroke-dasharray="2 8" d="M199 201Q190 230 204 249T253 308"/>
+  <path class="road c" stroke-dasharray="13 7 2 7" d="M524 269Q512 344 503 466Q449 479 388 462T277 452Q214 459 157 447"/>
+  <path class="road d" stroke-dasharray="5 10" d="M284 179Q287 241 264 304"/>
+  <path class="road e" stroke-dasharray="18 8" d="M189 204Q176 241 195 258Q178 281 159 302T135 354Q111 377 91 399"/>
+  <path d="M253 321v19l42 182" fill="none" stroke="#6c806f" stroke-width="1.5" stroke-dasharray="3 6"/>
+
+  <g class="place">
+    <text x="302" y="167">तल्लो स्टेसन</text>
+    <text x="110" y="195">गोदाम</text>
+    <text x="34" y="247">भञ्ज्याङ</text>
+    <text x="275" y="308">चन्द्रागिरि शिखर</text>
+    <text x="471" y="173">कीर्तिपुर</text>
+    <text x="488" y="241">टौदह</text>
+    <text x="520" y="471">फर्पिङ</text>
+    <text x="59" y="346">चित्लाङ</text>
+    <text x="33" y="430">टौखेल</text>
+    <text x="66" y="455">मार्खु</text>
+    <text x="177" y="504">इन्द्रसरोवर</text>
+  </g>
+  <g class="tag">
+    <g class="a" transform="translate(271 165)"><rect x="-16" y="-11" width="32" height="22" rx="6"/><text>A1</text></g>
+    <g class="a" transform="translate(233 285)"><rect x="-16" y="-11" width="32" height="22" rx="6"/><text>A2</text></g>
+    <g class="a" transform="translate(493 194)"><rect x="-16" y="-11" width="32" height="22" rx="6"/><text>A3</text></g>
+    <g class="b" transform="translate(199 196)"><rect x="-16" y="-11" width="32" height="22" rx="6"/><text>B1</text></g>
+    <g class="b" transform="translate(204 249)"><rect x="-16" y="-11" width="32" height="22" rx="6"/><text>B2</text></g>
+    <g class="b" transform="translate(253 308)"><rect x="-16" y="-11" width="32" height="22" rx="6"/><text>B3</text></g>
+    <g class="c" transform="translate(524 269)"><rect x="-16" y="-11" width="32" height="22" rx="6"/><text>C1</text></g>
+    <g class="c" transform="translate(503 466)"><rect x="-16" y="-11" width="32" height="22" rx="6"/><text>C2</text></g>
+    <g class="c" transform="translate(157 447)"><rect x="-16" y="-11" width="32" height="22" rx="6"/><text>C3</text></g>
+    <g class="d" transform="translate(285 192)"><rect x="-16" y="-11" width="32" height="22" rx="6"/><text>D1</text></g>
+    <g class="e" transform="translate(170 218)"><rect x="-16" y="-11" width="32" height="22" rx="6"/><text>E1</text></g>
+    <g class="e" transform="translate(135 354)"><rect x="-16" y="-11" width="32" height="22" rx="6"/><text>E2</text></g>
+    <g class="e" transform="translate(91 399)"><rect x="-16" y="-11" width="32" height="22" rx="6"/><text>E3</text></g>
+  </g>
+  <rect x="26" y="528" width="588" height="123" rx="12" fill="#faf6eb" stroke="#b8bb9e"/>
+  <text class="place" x="47" y="554">माथिल्लो परिसर · परिवारको पैदल क्रम</text>
+  <path class="road d" stroke-dasharray="5 10" d="M99 586H528"/>
+  <g class="tag d">
+    <g transform="translate(99 586)"><rect x="-16" y="-11" width="32" height="22" rx="6"/><text>D2</text></g>
+    <g transform="translate(308 586)"><rect x="-16" y="-11" width="32" height="22" rx="6"/><text>D3</text></g>
+    <g transform="translate(528 586)"><rect x="-16" y="-11" width="32" height="22" rx="6"/><text>D4</text></g>
+  </g>
+  <g class="place" text-anchor="middle">
+    <text x="99" y="624">माथिल्लो स्टेसन</text><text x="308" y="624">खेलमैदान</text><text x="528" y="624">खाना खाने ठाउँ</text>
+  </g>
+</svg>

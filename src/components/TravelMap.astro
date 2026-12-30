@@ -1,0 +1,130 @@
+---
+import Base from '../layouts/Base.astro';
+import { mapCopy } from '../data/travel-map-copy';
+import { mapPaths, operator, routes, sources } from '../data/travel-map';
+
+interface Props { lang: 'en' | 'ne' }
+const { lang } = Astro.props;
+const alternate = lang === 'en' ? 'ne' : 'en';
+const copy = mapCopy[lang];
+const origin = 'https://chandragiritop.com';
+const mapImage = lang === 'ne' ? '/images/chandragiri-travel-map-ne.svg' : '/images/chandragiri-travel-map.svg';
+const mapLabel = lang === 'ne' ? 'चन्द्रागिरि यात्रा नक्सा' : 'Chandragiri travel map';
+const scrollHint = lang === 'ne'
+  ? 'पूरै नक्सा हेर्न बायाँ–दायाँ सार्नुहोस् वा किबोर्डका तीर कुञ्जी थिच्नुहोस्।'
+  : 'Swipe sideways or use the left and right arrow keys to see the full map.';
+const routeLetters = 'ABCDE';
+---
+<Base lang={lang} title={copy.title} description={copy.description}>
+  <Fragment slot="head">
+    <link rel="alternate" hreflang="ne" href={origin + mapPaths.ne} />
+    <link rel="alternate" hreflang="en" href={origin + mapPaths.en} />
+  </Fragment>
+
+  <section class="hero section">
+    <div class="shell">
+      <h1>{copy.headline}</h1>
+      <p class="lead">{copy.intro}</p>
+      <a href={mapPaths[alternate]} lang={alternate} hreflang={alternate}>{copy.alternate}</a>
+    </div>
+  </section>
+
+  <div class="shell content">
+    <figure class="route-map">
+      <p class="map-scroll-hint" id="map-scroll-hint">{scrollHint}</p>
+      <div class="map-scroll" role="region" aria-label={mapLabel} aria-describedby="map-scroll-hint" tabindex="0">
+        <img src={mapImage} width="640" height="674" alt={copy.alt} fetchpriority="high" />
+      </div>
+      <figcaption>{copy.caption}</figcaption>
+    </figure>
+
+    <nav class="map-menu section" aria-label={copy.legend}>
+      <h2>{copy.legend}</h2>
+      <ul>
+        {routes.map((route, index) => (
+          <li><a href={'#' + route.id} style={`--route-color:${route.color}`}>
+            <span class="route-code">{routeLetters[index]}</span> {route.name[lang]}
+          </a></li>
+        ))}
+      </ul>
+    </nav>
+
+    <p>{copy.estimates}</p>
+    {routes.map((route, index) => (
+      <section id={route.id} class="section" style={`--route-color:${route.color}`}>
+        <h2><span class="route-code">{routeLetters[index]}</span> {route.name[lang]}</h2>
+        <p>{route.plan[lang]}</p>
+        <ol class="route-stops">
+          {route.stops.map((stop, stopIndex) => (
+            <li>
+              <h3><span class="route-code">{routeLetters[index]}{stopIndex + 1}</span> {stop.name[lang]}</h3>
+              <p>{stop.visit[lang]}</p>
+              {stop.guide && <p><a href={`/${stop.guide}/`} hreflang="en">{copy.links.guide}<span class="visually-hidden"> · {stop.name[lang]}</span></a></p>}
+            </li>
+          ))}
+        </ol>
+        <p>{route.advice[lang]}</p>
+      </section>
+    ))}
+
+    <section class="section" id="transport">
+      <h2>{copy.transport}</h2>
+      {copy.tips.map(([heading, body]) => <div><h3>{heading}</h3><p>{body}</p></div>)}
+      <ul>
+        <li><a href={operator + 'contact/'}>{copy.links.operator}</a></li>
+        <li><a href="/public-transport/" hreflang="en">{copy.links.bus}</a></li>
+        <li><a href="/last-cable-car/" hreflang="en">{copy.links.last}</a></li>
+        <li><a href="https://immigration.gov.np/visa-information">{copy.links.visa}</a></li>
+        <li><a href="https://www.nepalpolice.gov.np/ne/tourist-police/">{copy.links.police}</a></li>
+      </ul>
+    </section>
+
+    <section class="section" id="faq">
+      <h2>{lang === 'en' ? 'Frequently asked questions' : 'बारम्बार सोधिने प्रश्न'}</h2>
+      {copy.questions.map(([question, answer]) => (
+        <details class="card faq"><summary>{question}</summary><p>{answer}</p></details>
+      ))}
+    </section>
+
+    <section class="section" id="sources">
+      <h2>{copy.links.government}</h2>
+      <ul>{sources.map((source) => <li><a href={source.url}>{source[lang]}</a></li>)}</ul>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .route-map { margin-inline: auto; max-width: 640px; }
+  .map-scroll { max-width: 100%; overflow-x: auto; }
+  .map-scroll:focus-visible { outline: 3px solid #b6422b; outline-offset: 3px; }
+  .map-scroll img { display: block; width: 100%; min-width: 640px; height: auto; }
+  .map-scroll-hint { display: none; }
+  @media (width < calc(640px + 2rem)) {
+    .map-scroll-hint { display: block; }
+  }
+  .map-menu ul { padding: 0; list-style: none; display: grid; gap: .4rem; }
+  .map-menu a { display: block; padding: .55rem .25rem; }
+  .route-code {
+    background: var(--route-color);
+    border-radius: .35em;
+    color: white;
+    display: inline-block;
+    font-size: .78em;
+    line-height: 1.45;
+    min-width: 1.8em;
+    padding: 0 .25em;
+    text-align: center;
+  }
+  .route-stops { padding-inline-start: 1.5rem; }
+  .route-stops li + li { margin-top: 1.2rem; }
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>
